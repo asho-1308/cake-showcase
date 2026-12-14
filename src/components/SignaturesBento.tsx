@@ -79,28 +79,28 @@ export const SignaturesBento: React.FC<{ onSelectFlavor: (flavorName: string) =>
   const sectionRef = useRef<HTMLElement | null>(null);
 
   useGSAP(
-    () => {
-      gsap.fromTo(
-        '.flavor-card',
-        { y: 40, opacity: 0, scale: 0.96 },
-        {
-          y: 0,
-          opacity: 1,
-          scale: 1,
-          duration: 0.8,
-          stagger: 0.15,
-          ease: 'power3.out',
-          clearProps: 'transform,opacity',
-          scrollTrigger: {
-            trigger: sectionRef.current,
-            start: 'top 80%',
-            once: true,
-          },
-        }
-      );
-    },
-    { scope: sectionRef }
-  );
+  () => {
+    gsap.fromTo(
+      '.flavor-card',
+      { y: 40, opacity: 0, scale: 0.96 },
+      {
+        y: 0,
+        opacity: 1,
+        scale: 1,
+        duration: 0.75,
+        stagger: 0.12,
+        ease: 'power3.out',
+        clearProps: 'transform,opacity',
+        scrollTrigger: {
+          trigger: sectionRef.current,
+          start: 'top 88%',
+          once: true,
+        },
+      }
+    );
+  },
+  { scope: sectionRef }
+);
 
   return (
     <section id="flavors" ref={sectionRef} className="py-28 px-6 md:px-16 max-w-7xl mx-auto">
